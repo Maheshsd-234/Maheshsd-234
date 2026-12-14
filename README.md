@@ -84,20 +84,10 @@ I enjoy turning an idea into a complete product — from **architecture and AI m
 
 ---
 
-# 📊 GitHub Analytics
+# 📊 Languages & Activity
 
 <div align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Maheshsd-234&theme=github_dark" />
-  <br><br>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Maheshsd-234&theme=onedark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="170" />
-</div>
-
----
-
-# 🔥 Contribution Streak
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Maheshsd-234&theme=github-dark-blue&hide_border=true" />
 </div>
 
 ---
@@ -110,22 +100,6 @@ I enjoy turning an idea into a complete product — from **architecture and AI m
     alt="GitHub Contribution Snake Animation"
   />
 </p>
-
----
-
-# 📈 Contribution Activity
-
-<div align="center">
-  <img width="98%" src="https://ashutosh00710.github.io/github-readme-activity-graph/graph.php?username=Maheshsd-234&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" />
-</div>
-
----
-
-# 💻 Commit Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Maheshsd-234&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&count_private=true&custom_title=My%20GitHub%20Activity" />
-</div>
 
 ---
 
